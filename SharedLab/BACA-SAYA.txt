@@ -1,0 +1,13 @@
+PANDUAN PENGGUNAAN SHARED LAB
+
+Selamat datang di SharedLab.
+
+Aturan penyimpanan:
+1. Simpan file sesuai kelas masing-masing.
+2. Gunakan folder kelompok yang sudah disediakan.
+3. Gunakan nama file yang jelas dan mudah dikenali.
+4. Jangan mengubah atau menghapus file kelompok lain.
+5. Simpan dokumentasi kegiatan di folder yang sesuai.
+6. Hubungi administrator jika mengalami masalah akses.
+
+SharedLab - Sistem Penyimpanan Bersama Lab Sekolah
