@@ -184,4 +184,90 @@ find . -type f
 ## Kesimpulan
 
 Struktur SharedLab terorganisir per kelas dan kelompok; operasi file dasar (cp, mv, rm) berhasil didemonstrasikan.
+
+## Bukti Pendukung (Evidence)
+
+### 04 — Kondisi LabAwal
+
+![Pembuatan dan tree LabAwal](../evidence/part-1-directory-navigation/04-labawal-creation-and-tree.png)
+
+**Caption:** Pembuatan direktori dan file simulasi untuk memeriksa kondisi awal.
+
+**Command yang terlihat:** `mkdir`, `touch`, `tree ~/LabAwal`
+
+**Analisis Output:** Tree menampilkan struktur LabAwal dengan lima folder dan lima file, termasuk folder bernama `baru` dan `baru (3)`.
+
+**Hubungan dengan Tujuan Praktik:** Menunjukkan kondisi awal yang menjadi alasan pengorganisasian direktori.
+
+### 05 — Pemeriksaan Awal SharedLab
+
+![Lokasi dan isi awal SharedLab](../evidence/part-1-directory-navigation/05-sharedlab-directory-check.png)
+
+**Caption:** Verifikasi lokasi SharedLab sebelum pembuatan struktur kelas.
+
+**Command yang terlihat:** `mkdir SharedLab`, `cd SharedLab`, `pwd`, `ls -la`
+
+**Analisis Output:** Path yang terlihat adalah `/home/lenovo/SharedLab`; isi direktori hanya menampilkan `.` dan `..`.
+
+**Hubungan dengan Tujuan Praktik:** Memastikan operasi selanjutnya dilakukan di direktori yang dituju.
+
+### 06 — Membuat dan Membaca BACA-SAYA.txt
+
+![Pembuatan dan pembacaan BACA-SAYA.txt](../evidence/part-2-file-management/06-baca-saya-creation-and-cat.png)
+
+**Caption:** Menulis panduan penggunaan SharedLab dan membaca kembali isinya.
+
+**Command yang terlihat:** `cat > BACA-SAYA.txt`, `cat BACA-SAYA.txt`, `touch`
+
+**Analisis Output:** Teks aturan SharedLab terlihat pada terminal, kemudian beberapa command `touch` untuk file tugas.
+
+**Hubungan dengan Tujuan Praktik:** Menyediakan petunjuk penggunaan dan menunjukkan operasi file teks dasar.
+
+### 07 — Struktur Kelas dan Kelompok
+
+![Struktur kelas dan kelompok hasil tree](../evidence/part-2-file-management/07-class-group-tree-structure.png)
+
+**Caption:** Pemeriksaan struktur SharedLab setelah direktori dan file contoh dibuat.
+
+**Command yang terlihat:** `echo`, `tree`
+
+**Analisis Output:** Tree menampilkan `Kelas-X`, `Kelas-XI`, `Kelas-XII` dan kelompok di dalamnya; file contoh terlihat pada kelompok di `Kelas-X`.
+
+**Hubungan dengan Tujuan Praktik:** Memeriksa hierarki kelas dan kelompok serta penempatan file contoh.
+
+### 08 — Operasi cp, mv, dan rm
+
+![Rangkaian cp, mv, dan rm beserta listing](../evidence/part-2-file-management/08-cp-mv-rm-operations.png)
+
+**Caption:** Demonstrasi penyalinan, pemindahan, dan penghapusan file.
+
+**Command yang terlihat:** `cp`, `mv`, `rm`, `ls -l`, `ls -la`
+
+**Analisis Output:** Percobaan awal memakai `Backup` menghasilkan error karena nama/path tidak cocok. Perintah berikutnya memakai `backup`; listing memperlihatkan hasil salinan, file pada tujuan setelah `mv`, dan `backup` kosong setelah `rm`.
+
+**Hubungan dengan Tujuan Praktik:** Memperlihatkan perbedaan salin, pindah, dan hapus sekaligus pentingnya mencocokkan path dan kapitalisasi.
+
+### 09 — Verifikasi Struktur dan File dengan tree/find
+
+![Tree dan daftar file hasil find](../evidence/part-2-file-management/09-final-structure-and-find.png)
+
+**Caption:** Pemeriksaan struktur dan pencarian file setelah operasi manajemen.
+
+**Command yang terlihat:** `tree`, `find . -type f`
+
+**Analisis Output:** Tree menampilkan struktur SharedLab termasuk `backup`; `find` menampilkan path file yang terlihat pada tangkapan layar.
+
+**Hubungan dengan Tujuan Praktik:** Memeriksa keadaan akhir menggunakan representasi hierarki dan daftar file.
+
+### 14 — Struktur Akhir SharedLab
+
+![Tree akhir dan listing tingkat atas](../evidence/part-2-file-management/14-final-sharedlab-tree-and-list.png)
+
+**Caption:** Pemeriksaan tree dan listing tingkat atas setelah konfigurasi.
+
+**Command yang terlihat:** `tree`, `ls -l`
+
+**Analisis Output:** Struktur kelas dan file terlihat; listing tingkat atas menampilkan `BACA-SAYA.txt`, direktori kelas, serta `backup`.
+
+**Hubungan dengan Tujuan Praktik:** Memberikan ringkasan visual hasil pengorganisasian SharedLab.
 EOF

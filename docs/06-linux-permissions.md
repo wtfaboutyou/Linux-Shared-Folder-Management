@@ -111,4 +111,42 @@ drwxr-xr-x 755 kelompok3:kelompok3 Kelas-X/Kelompok-3
 ## Kesimpulan
 
 Permission akhir sesuai konfigurasi yang diharapkan dan terverifikasi dengan `ls` dan `stat`.
+
+## Bukti Pendukung (Evidence)
+
+### 12 — Permission Awal 777 dan Perintah chown
+
+![Permission 777 dan command chown](../evidence/part-3-permission-management/12-initial-permission-777-and-chown.png)
+
+**Caption:** Pemeriksaan permission 777 dan command perubahan ownership folder kelompok.
+
+**Command yang terlihat:** `chmod -R 777`, `ls -ld`, `ls -l`, `chown`, `chown -R`
+
+**Analisis Output:** `ls -ld` menampilkan `rwxrwxrwx` pada `Kelas-X/Kelompok-1`. Command `chown` untuk direktori kelas dan folder kelompok terlihat setelahnya; screenshot ini tidak menampilkan output verifikasi ownership setelah command tersebut.
+
+**Hubungan dengan Tujuan Praktik:** Mendokumentasikan kondisi permission awal dan perintah perubahan owner/group.
+
+### 13 — Permission Direktori/File dan Verifikasi
+
+![Command chmod dan output verifikasi stat](../evidence/part-3-permission-management/13-permission-chmod-and-stat-verification.png)
+
+**Caption:** Penerapan permission dan pemeriksaan direktori serta file.
+
+**Command yang terlihat:** `find ... -exec chmod 755`, `find ... -exec chmod 644`, `chmod 644`, `chmod 755`, `ls -ld`, `stat`
+
+**Analisis Output:** Output `ls -ld` dan `stat` menampilkan direktori dengan mode 755, file dengan mode 644, serta informasi owner/group yang tampak pada hasil terminal.
+
+**Hubungan dengan Tujuan Praktik:** Membandingkan perintah perubahan permission dengan output pemeriksaan permission dan ownership.
+
+### 14 — Tree dan Listing Akhir SharedLab
+
+![Struktur akhir dan listing SharedLab](../evidence/part-2-file-management/14-final-sharedlab-tree-and-list.png)
+
+**Caption:** Pemeriksaan struktur akhir dan permission objek di tingkat atas SharedLab.
+
+**Command yang terlihat:** `tree`, `ls -l`
+
+**Analisis Output:** Listing tingkat atas memperlihatkan permission direktori kelas; screenshot ini tidak menggantikan output `ls -ld` dan `stat` yang ditampilkan pada bukti sebelumnya.
+
+**Hubungan dengan Tujuan Praktik:** Menunjukkan struktur SharedLab dan pemeriksaan permission objek tingkat atas; detail mode dan ownership kelompok dilihat pada output `ls -ld`/`stat`.
 EOF

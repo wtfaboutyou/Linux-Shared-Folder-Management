@@ -50,4 +50,42 @@ uid=1013(kelompok3) gid=1013(kelompok3) groups=1013(kelompok3),100(users)
 **Alasan Penggunaan:** Verifikasi memastikan akun benar-benar tersedia dan siap digunakan untuk pengaturan ownership.
 
 **Kesimpulan:** Tiga akun kelompok tersedia dengan UID/GID berbeda dan siap digunakan.
+
+## Bukti Pendukung (Evidence)
+
+### 10 — Prompt Pembuatan Akun
+
+![Prompt adduser untuk kelompok1 dan kelompok2](../evidence/part-3-user-management/10-adduser-prompts.png)
+
+**Caption:** Tahap interaktif pembuatan akun `kelompok1` dan `kelompok2`.
+
+**Command yang terlihat:** `sudo adduser kelompok1`, `sudo adduser kelompok2`
+
+**Analisis Output:** Prompt password dan konfirmasi informasi pengguna terlihat. Screenshot ini sendiri tidak memperlihatkan output akhir pembuatan kedua akun.
+
+**Hubungan dengan Tujuan Praktik:** Mendokumentasikan tahap interaktif; hasil keberadaan akun diperiksa pada screenshot berikutnya.
+
+### 11 — Pembuatan kelompok3 dan Verifikasi UID/GID
+
+![Adduser kelompok3 dan output id ketiga akun](../evidence/part-3-user-management/11-user-creation-and-id-verification.png)
+
+**Caption:** Penyelesaian pembuatan akun `kelompok3` dan pemeriksaan identitas semua akun kelompok.
+
+**Command yang terlihat:** `sudo adduser kelompok3`, `id kelompok1`, `id kelompok2`, `id kelompok3`
+
+**Analisis Output:** Output `id` menampilkan UID/GID 1011, 1012, dan 1013 serta grup `users` untuk akun yang ditampilkan.
+
+**Hubungan dengan Tujuan Praktik:** Memeriksa UID/GID yang menjadi dasar pengelolaan identitas dan ownership.
+
+### 15 — Screenshot Keanggotaan Grup (Perlu Klarifikasi)
+
+![Output groups untuk akun siswa](../evidence/review-needed/15-group-membership-clarification.png)
+
+**Caption:** Output `groups` untuk akun `siswa1` sampai `siswa6`.
+
+**Command yang terlihat:** `groups siswa1` hingga `groups siswa6`
+
+**Analisis Output:** Terlihat grup `kelompok_a`, `kelompok_b`, dan `kelompok_c` di konteks `Linux-Group-Assignment-System`. Nama akun dan grup berbeda dari `kelompok1`–`kelompok3` pada praktik SharedLab.
+
+**Hubungan dengan Tujuan Praktik:** Hubungan screenshot ini dengan praktik SharedLab belum dapat dipastikan; screenshot disimpan untuk klarifikasi dan belum dihitung sebagai bukti akun kelompok SharedLab.
 EOF
